@@ -3,11 +3,11 @@ Welcome to my personal repository tracking my progress and problem-solving
 solutions through Dr. Mohammed Abu-Hadhoud's Programming Advices roadmap
 
 📚 Completed Courses:
-  ✅ 01 - Programming Foundations - Level 1
-  ✅ 02 - Algorithms & Problem-Solving - Level 1
-  ✅ 03 - Introduction to Programming Using C++ - Level 1
-  ✅ 04 - Algorithms & Problem-Solving - Level 1 (Solutions) >> Uploaded.
-  ⏳ 05 - Algorithms & Problem-Solving - Level 2 
+- ✅ 01 - Programming Foundations - Level 1
+- ✅ 02 - Algorithms & Problem-Solving - Level 1
+- ✅ 03 - Introduction to Programming Using C++ - Level 1
+- ✅ 04 - Algorithms & Problem-Solving - Level 1 (Solutions) >> Uploaded.
+- ⏳ 05 - Algorithms & Problem-Solving - Level 2 
 
 🛠️ Languages & Tools
 - Visual Studio / VS Code
