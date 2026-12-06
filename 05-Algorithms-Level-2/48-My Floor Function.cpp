@@ -17,7 +17,7 @@ double GetFractionPart(double Number)
 	return Number - int(Number);
 }
 
-int MyFloor(double Number)
+int MyFloorFunction(double Number)
 {
 	if (abs(GetFractionPart(Number)) > 0)
 	{
