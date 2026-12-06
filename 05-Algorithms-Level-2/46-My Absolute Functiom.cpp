@@ -21,10 +21,7 @@ int MyAbsoluteFunction(int Number)
 
 int CPlusPlusAbsoluteFunction(int Number)
 {
-	if (Number < 0)
-		return abs(Number);
-	else
-		return Number;
+	return abs(Number);
 }
 
 int main()
