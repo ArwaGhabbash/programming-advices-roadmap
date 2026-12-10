@@ -62,7 +62,7 @@ enGameChoices ReadPlayerChoice()
 	return PlayerChoice;
 }
 
-short RandomNumber(short From, short To)
+short GenerateRandomNumber(short From, short To)
 {
 	return rand() % (To - From + 1) + From;
 }
@@ -70,7 +70,7 @@ short RandomNumber(short From, short To)
 enGameChoices GenerateComputerChoice()
 {
 	enGameChoices RandomChoice;
-	RandomChoice = enGameChoices(RandomNumber(1, 3));
+	RandomChoice = enGameChoices(GenerateRandomNumber(1, 3));
 
 	return RandomChoice;
 }
@@ -104,10 +104,10 @@ enGameResults ComputeRoundResult(stRoundInfo RoundInfo)
 			return enGameResults::PlayerWin;
 	}
 
-	return enGameResults::PlayerWin;
+	return enGameResults::Tie;;
 }
 
-string ChoiceName(enGameChoices Choice)
+string GetChoiceName(enGameChoices Choice)
 {
 	switch (Choice)
 	{
@@ -122,7 +122,7 @@ string ChoiceName(enGameChoices Choice)
 	}
 }
 
-string ShowRoundResult(stRoundInfo RoundInfo)
+string GetRoundResult(stRoundInfo RoundInfo)
 {
 	switch (RoundInfo.RoundResult) {
 	case enGameResults::Tie:
@@ -142,9 +142,9 @@ string ShowRoundResult(stRoundInfo RoundInfo)
 
 void PrintRoundResults(stRoundInfo RoundInfo)
 {
-	cout << "\n> You chose: (" << ChoiceName(RoundInfo.PlayerChoice) << ")\n";
-	cout << "> Computer:  (" << ChoiceName(RoundInfo.ComputerChoice) << ")\n";
-	cout << ">> " << ShowRoundResult(RoundInfo);
+	cout << "\n> You chose: (" << GetChoiceName(RoundInfo.PlayerChoice) << ")\n";
+	cout << "> Computer:  (" << GetChoiceName(RoundInfo.ComputerChoice) << ")\n";
+	cout << ">> " << GetRoundResult(RoundInfo);
 	cout << "\n\n";
 }
 
@@ -179,7 +179,7 @@ void PrintGameResults(stPoints Points, stRoundInfo RoundInfo)
 	system("pause");
 	system("color 07");
 
-	cout << "*************************";
+	cout << "\n*************************";
 	cout << "\n\tGAME OVER!\t\n";
 	cout << "*************************\n";
 	cout << "Game Rounds: " << RoundInfo.RoundsCounter << "\n";
