@@ -5,12 +5,10 @@ Welcome to my personal repository tracking my progress and problem solving solut
 ## 📚 Completed Courses
 - ✅ **01 - Programming Foundations - Level 1**
 - ✅ **02 - Algorithms & Problem-Solving - Level 1**
-- ✅ **03 - Introduction to Programming Using C++ - Level 1**  
-  > **Uploaded** *(all exercises solved, selected highlights covering core topics)*
-- ✅ **04 - Algorithms & Problem-Solving - Level 1 (Solutions)**  
-  > **Uploaded**
-- ✅ **05 - Algorithms & Problem-Solving - Level 2**  
-  > **Uploaded**
+- ✅ **[03 - Introduction to Programming Using C++ - Level 1](./03-Introduction-to-Programming-Using-C++-Level-1)**  
+  >*(all exercises solved, selected highlights covering core topics)*
+- ✅ **[04 - Algorithms & Problem-Solving - Level 1 (Solutions)](./04-Algorithms-Level-1-Solutions)**  
+- ✅ **[05 - Algorithms & Problem-Solving - Level 2](./05-Algorithms-Level-2)**  
 - ⏳ **06 - Introduction to Programming Using C++ - Level 2** *(In Progress)*
 
 ## 🧮 Featured Projects
