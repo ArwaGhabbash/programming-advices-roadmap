@@ -1,7 +1,5 @@
 #include "../My-Cpp-Libraries/InputLibrary.h"
-#include "../My-Cpp-Libraries/OutputLibrary.h"
 #include <iostream>
-#include "InputLibrary.h"
 
 int main()
 {
