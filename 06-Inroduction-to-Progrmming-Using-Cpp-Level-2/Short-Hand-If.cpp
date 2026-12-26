@@ -1,3 +1,5 @@
+#include "../My-Cpp-Libraries/InputLibrary.h"
+#include "../My-Cpp-Libraries/OutputLibrary.h"
 #include <string>
 #include "InputLibrary.h"
 #include "OutputLibrary.h"
