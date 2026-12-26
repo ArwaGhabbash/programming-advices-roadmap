@@ -15,6 +15,14 @@ Welcome to my personal repository tracking my progress and problem solving solut
 -  **[Rock Paper Scissors Console Game](./05-Algorithms-Level-2/Projects/01-Rock-Paper-Scissors)** - Multi round game with score tracking & console UI feedback.
 -  **[Math Quiz Console App](./05-Algorithms-Level-2/Projects/02-Math-Quiz)** - Customizable arithmetic quiz with difficulty levels, mixed operations & instant feedback.
 
+## 🚀 Getting Started
+
+To clone this repository along with the linked custom C++ libraries (`My-Cpp-Libraries`), run:
+
+```bash
+git clone --recursive https://github.com/ArwaGhabbash/programming-advices-roadmap.git
+```
+
 ## 🛠️ Languages & Tools
 - C++
 - Visual Studio / VS Code
